@@ -1,3 +1,5 @@
+
+
 # Spec.Project-UI: Multi-Protocol Web HMI for Process Flow Tank
 
 A Multi-Protocol (OPC-UA, MODBUS, MQTT) supported Web HMI development for the Control System of a Process Flow Tank using **CDP Studio**.
@@ -44,7 +46,7 @@ The simulation is based on fundamental fluid dynamics:
 
 - **Platform**: CDP Studio IDE
 - **Language**: C++ (Library Development), Python (Configurator API)
-- **HMI Technlogy**: CDP Studio Web HMI (HTML5)
+- **HMI Technology**: CDP Studio Web HMI (HTML5)
 
 ---
 Developed as part of the IE505718 - Simulation and Visualization Specialization Project at NTNU.
